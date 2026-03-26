@@ -1,0 +1,8 @@
+file_format: "1"
+id: GeaconSparagmos
+name: GeaconSparagmos
+type: shield
+url: https://github.com/te9no/zmk-keyboard-GeaconSparagmos
+requires: [seeeduino_xiao_ble]
+features:
+  - keys

@@ -1,0 +1,20 @@
+---
+include:
+# Left Shields
+# Right Shields
+  - board: seeeduino_xiao_ble
+    shield: Sparagmos_R rgbled_adapter nice_oled
+    snippet: zmk-usb-logging studio-rpc-usb-uart
+    cmake-args: -DZMK_EXTRA_MODULES=/zmk-workspace/zmk-input-processor-temp-layer-withDeadZone
+    artifact-name: Sparagmos_R
+
+  - board: seeeduino_xiao_ble
+    shield: Sparagmos_L rgbled_adapter nice_oled
+    snippet: zmk-usb-logging studio-rpc-usb-uart
+    cmake-args: -DZMK_EXTRA_MODULES=/zmk-workspace/zmk-input-processor-temp-layer-withDeadZone
+    artifact-name: Sparagmos_L
+
+# Settings Reset
+  - board: seeeduino_xiao_ble
+    shield: settings_reset
+

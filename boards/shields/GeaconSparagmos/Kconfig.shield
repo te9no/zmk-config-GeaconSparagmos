@@ -1,0 +1,5 @@
+config SHIELD_Sparagmos_R
+    def_bool $(shields_list_contains,Sparagmos_R)
+
+config SHIELD_Sparagmos_L
+    def_bool $(shields_list_contains,Sparagmos_L)
